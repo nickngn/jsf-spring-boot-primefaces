@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:p="http://primefaces.org/ui">
+<h:head>
+    <title>Hello</title>
+</h:head>
+<h:body>
+    <h:form>
+        <h:inputText value="#{bean.value}" />
+        <p:inputText value="#{bean.value}" />
+        <p:commandButton value="Submit" action="#{bean.submit}" />
+    </h:form>
+</h:body>
+</html>

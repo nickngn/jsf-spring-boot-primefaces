@@ -1,0 +1,54 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:ui="jakarta.faces.facelets"
+      xmlns:f="jakarta.faces.core">
+
+<h:head>
+    <title><ui:insert name="title">JSF Spring Boot Application</ui:insert></title>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <!-- CSS Resources -->
+    <h:outputStylesheet library="css" name="styles.css"/>
+    <h:outputStylesheet library="css" name="bootstrap.min.css"/>
+
+    <!-- JavaScript Resources -->
+    <h:outputScript library="js" name="app.js"/>
+</h:head>
+
+<h:body>
+    <div id="header">
+        <ui:insert name="header">
+            <div class="navbar">
+                <div class="container">
+                    <h1>JSF Spring Boot Application</h1>
+                    <nav>
+                        <h:link outcome="/xhtml/index" value="Home" styleClass="nav-link"/>
+                        <h:link outcome="/xhtml/users" value="Users" styleClass="nav-link"/>
+                        <h:link outcome="/xhtml/about" value="About" styleClass="nav-link"/>
+                    </nav>
+                </div>
+            </div>
+        </ui:insert>
+    </div>
+
+    <div id="content" class="container">
+        <ui:insert name="content">
+            Default content
+        </ui:insert>
+    </div>
+
+    <div id="footer">
+        <ui:insert name="footer">
+            <div class="footer">
+                <div class="container">
+                    <p>&copy; 2024 JSF Spring Boot Application. All rights reserved.</p>
+                    <img src="#{resource['images:logo.png']}" alt="Logo" width="50"/>
+                </div>
+            </div>
+        </ui:insert>
+    </div>
+</h:body>
+</html>
