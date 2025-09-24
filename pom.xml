@@ -43,11 +43,6 @@
             <artifactId>mojarra4-spring-boot-starter</artifactId>
             <version>5.5.5</version>
         </dependency>
-        <dependency>
-            <groupId>org.glassfish</groupId>
-            <artifactId>jakarta.faces</artifactId>
-            <version>4.0.5</version> <!-- or latest -->
-        </dependency>
 
         <!-- PrimeFaces Spring Boot Starter -->
         <dependency>
